@@ -206,7 +206,8 @@
             //else
             //  Console.WriteLine("Consonant");
             //}
-            //  }
-            //}
-            //}
+        }
+    }
+}
+
 
